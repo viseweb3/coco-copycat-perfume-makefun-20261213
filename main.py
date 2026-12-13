@@ -1,3 +1,24 @@
+"""Write the DIY perfume recipe entry to /output/entry.txt."""
+
 import os
-os.makedirs('/output',exist_ok=True)
-open('/output/entry.txt','w').write("DIY Coco-inspired perfume (10 ml): You need a clean 10 ml spray bottle, small funnel, 8 ml perfumer's alcohol (or high-proof vodka), 1.5 ml fractionated coconut oil, and essential/fragrance oils. 1) Add base to bottle: 6 drops patchouli, 3 vetiver, 5 vanilla, 4 white musk. 2) Heart: 6 May rose, 5 jasmine, 4 lychee. 3) Top: 8 Sicilian orange, 7 bergamot. My fresh twist: chill the sealed bottle 10 minutes before step 4 for a brighter citrus lift. 4) Pour in alcohol, then coconut oil; cap and shake gently 30 seconds. Rest 48 hours in a dark cupboard, shaking daily - no lab or long maceration. Patch-test on inner elbow; wait 24 hours, stop if irritated. Shake before use.")
+
+ENTRY = (
+    "Coco Mademoiselle-inspired DIY perfume (30 ml): Add to a dark spray "
+    "bottle 21 ml perfumer's alcohol, then 3 ml Sicilian orange + bergamot "
+    "blend (2:1), 3 ml May rose + jasmine (1:1), 1 ml lychee, 1.5 ml "
+    "patchouli, 0.5 ml vetiver, 0.5 ml vanilla, and 1.5 ml white musk "
+    "fragrance oils. Cap, shake 30 seconds, macerate 14 days in a cool "
+    "dark place, shaking daily. Chill 24 hours, coffee-filter into a clean "
+    "atomizer, rest 48 hours. Patch-test on inner elbow; wait 24 hours and "
+    "stop if irritated. Spray pulse points; reapply after 4-6 hours."
+)
+
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
