@@ -1,0 +1,3 @@
+import os
+os.makedirs('/output',exist_ok=True)
+open('/output/entry.txt','w').write("DIY Coco-inspired perfume (10 ml): You need a clean 10 ml spray bottle, small funnel, 8 ml perfumer's alcohol (or high-proof vodka), 1.5 ml fractionated coconut oil, and essential/fragrance oils. 1) Add base to bottle: 6 drops patchouli, 3 vetiver, 5 vanilla, 4 white musk. 2) Heart: 6 May rose, 5 jasmine, 4 lychee. 3) Top: 8 Sicilian orange, 7 bergamot. My fresh twist: chill the sealed bottle 10 minutes before step 4 for a brighter citrus lift. 4) Pour in alcohol, then coconut oil; cap and shake gently 30 seconds. Rest 48 hours in a dark cupboard, shaking daily - no lab or long maceration. Patch-test on inner elbow; wait 24 hours, stop if irritated. Shake before use.")
